@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Outfit, ui-sans-serif, system-ui, sans-serif;
+  color: #e8eef6;
+  background:
+    radial-gradient(900px 420px at 8% -10%, rgba(224, 177, 90, 0.09), transparent 55%),
+    radial-gradient(720px 480px at 100% 0%, rgba(126, 176, 212, 0.09), transparent 46%),
+    #070c14;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid #e0b15a;
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgba(224, 177, 90, 0.28);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a3a50;
+  border-radius: 99px;
+}
+
+.nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.serif {
+  font-family: Fraunces, ui-serif, Georgia, serif;
+}
